@@ -1,0 +1,99 @@
+{
+  "info": {
+    "name": "UniFECAF Flix - API de Filmes",
+    "_postman_id": "d82e5cc0-1a2a-4a42-8bb2-0c9f5e21b001",
+    "description": "Testes dos três endpoints exigidos no trabalho.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar todos os filmes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/v1/controle-filmes/filme",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "v1",
+            "controle-filmes",
+            "filme"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Buscar filme por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/v1/controle-filmes/filme/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "v1",
+            "controle-filmes",
+            "filme",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Filtrar por nome ou sinopse",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/v1/controle-filmes/filtro/filme?nome=sonhos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "v1",
+            "controle-filmes",
+            "filtro",
+            "filme"
+          ],
+          "query": [
+            {
+              "key": "nome",
+              "value": "sonhos"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Validar ID inexistente (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/v1/controle-filmes/filme/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "v1",
+            "controle-filmes",
+            "filme",
+            "9999"
+          ]
+        }
+      }
+    }
+  ]
+}
