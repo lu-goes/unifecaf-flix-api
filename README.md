@@ -2,7 +2,8 @@
 
 Projeto acadêmico de API REST em Node.js, Express, Prisma ORM e MySQL, organizado no padrão MVC.
 
-## 1. Pré-requisitos
+## 1. Como rodar o projeto
+Pré-requisitos
 
 - Node.js (versão LTS recomendada)
 - MySQL em execução
@@ -72,6 +73,3 @@ Exemplos:
 
 Importe `postman/UniFECAF-Flix.postman_collection.json` no Postman. Inicie a API e execute cada requisição. Registre capturas de tela das respostas para inserir no relatório e no material de entrega.
 
-## Observação acadêmica
-
-O projeto é uma implementação-base. Execute-o no seu ambiente, valide a conexão com seu MySQL e faça as capturas reais do Postman. Não apresente capturas simuladas como se fossem testes executados.
